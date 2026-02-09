@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hotel Booking - Tourer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Tourer</a>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2 class="text-center mb-4 text-danger">Luxury Paradise Hotel Booking</h2>
+
+    <div class="card shadow p-4">
+      <form id="bookingForm" novalidate>
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label" for="fullName">Full Name</label>
+            <input id="fullName" class="form-control" type="text" required />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="email">Email</label>
+            <input id="email" class="form-control" type="email" required />
+          </div>
+        </div>
+
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label" for="checkIn">Check-In Date</label>
+            <input id="checkIn" class="form-control" type="date" required />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="checkOut">Check-Out Date</label>
+            <input id="checkOut" class="form-control" type="date" required />
+          </div>
+        </div>
+
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label" for="adults">Adults</label>
+            <select id="adults" class="form-select" required>
+              <option value="">Select</option>
+              <option>1</option><option>2</option><option>3</option><option>4+</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="children">Children</label>
+            <select id="children" class="form-select" required>
+              <option value="">Select</option>
+              <option>0</option><option>1</option><option>2</option><option>3+</option>
+            </select>
+          </div>
+        </div>
+
+        <hr />
+        <h5 class="mb-3">Payment</h5>
+        <div class="mb-3">
+          <label class="form-label" for="cardNumber">Card Number</label>
+          <input id="cardNumber" class="form-control" inputmode="numeric" placeholder="1234 5678 9012 3456" required>
+        </div>
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label class="form-label" for="expiry">Expiry</label>
+            <input id="expiry" class="form-control" type="month" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="cvv">CVV</label>
+            <input id="cvv" class="form-control" inputmode="numeric" placeholder="123" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-danger w-100">Confirm Booking</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Tourer. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  // Wait until DOM ready
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('bookingForm');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Use browser validation first
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      // Read values
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const checkIn = document.getElementById('checkIn').value;
+      const checkOut = document.getElementById('checkOut').value;
+      const adults = document.getElementById('adults').value;
+      const children = document.getElementById('children').value;
+      const cardNumber = document.getElementById('cardNumber').value.replace(/\s+/g,'');
+      const cvv = document.getElementById('cvv').value.trim();
+
+      // Basic validations
+      if (new Date(checkOut) <= new Date(checkIn)) {
+        alert('❗ Check-Out date must be after Check-In date.');
+        return;
+      }
+      if (!/^\d{12,19}$/.test(cardNumber)) {
+        alert('❗ Enter a valid card number (12–19 digits).');
+        return;
+      }
+      if (!/^\d{3,4}$/.test(cvv)) {
+        alert('❗ Enter a valid CVV (3 or 4 digits).');
+        return;
+      }
+
+      // Build booking object
+      const booking = {
+        id: Date.now(),
+        name, email, checkIn, checkOut, adults, children,
+        createdAt: new Date().toISOString()
+      };
+
+      // Save to localStorage (simple demo DB)
+      const list = JSON.parse(localStorage.getItem('hotelBookings') || '[]');
+      list.push(booking);
+      localStorage.setItem('hotelBookings', JSON.stringify(list));
+
+      // Show confirmation then redirect to report
+      alert('✅ Booking confirmed for ' + name + ' — you will be taken to the bookings page.');
+      form.reset();
+      // redirect to booking-report.html (create next)
+      window.location.href = 'booking-report.html';
+    });
+  });
+  </script>
+</body>
+</html>

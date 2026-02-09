@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booking Report - Tourer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Tourer</a>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2 class="mb-4 text-danger">Saved Bookings</h2>
+
+    <div id="noBookings" class="alert alert-info" style="display:none;">
+      No bookings found. Make a booking first.
+    </div>
+
+    <div id="tableWrap" style="display:none;">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>#</th><th>Guest</th><th>Email</th><th>Check-In</th><th>Check-Out</th><th>Adults</th><th>Children</th><th>When</th>
+          </tr>
+        </thead>
+        <tbody id="bookingTbody"></tbody>
+      </table>
+      <button id="clearBtn" class="btn btn-sm btn-outline-danger">Clear All Bookings</button>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Tourer</p>
+  </footer>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const data = JSON.parse(localStorage.getItem('hotelBookings') || '[]');
+    const tbody = document.getElementById('bookingTbody');
+    const noBookings = document.getElementById('noBookings');
+    const tableWrap = document.getElementById('tableWrap');
+
+    if (!data.length) {
+      noBookings.style.display = 'block';
+      tableWrap.style.display = 'none';
+      return;
+    }
+
+    noBookings.style.display = 'none';
+    tableWrap.style.display = 'block';
+
+    data.forEach((b, i) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>${i+1}</td>
+        <td>${escapeHtml(b.name)}</td>
+        <td>${escapeHtml(b.email)}</td>
+        <td>${escapeHtml(b.checkIn)}</td>
+        <td>${escapeHtml(b.checkOut)}</td>
+        <td>${escapeHtml(b.adults)}</td>
+        <td>${escapeHtml(b.children)}</td>
+        <td>${new Date(b.createdAt).toLocaleString()}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    document.getElementById('clearBtn').addEventListener('click', () => {
+      if (!confirm('Clear all saved bookings?')) return;
+      localStorage.removeItem('hotelBookings');
+      location.reload();
+    });
+
+    // tiny helper to avoid injection
+    function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  });
+  </script>
+</body>
+</html>

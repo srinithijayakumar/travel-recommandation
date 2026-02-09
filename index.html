@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/4c729db828.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+
+    .carousel-item img {
+      height: 400px;
+      object-fit: cover;
+    }
+
+
+    .welcome-section {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      border-radius: 12px;
+      margin: 40px auto;
+      max-width: 900px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      color: white;
+    }
+
+    .welcome-section h2 {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .welcome-section p {
+      font-size: 1.1rem;
+      margin: 15px 0;
+    }
+
+    .welcome-section .btn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Tourer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div id="travelCarousel" class="carousel slide" data-bs-ride="carousel" style="margin-top:56px;">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/balif.webp" class="d-block w-100" alt="Bali">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Bali, Indonesia</h5>
+          <p>Relax on beautiful beaches and explore cultural temples.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/parisf.jpg" class="d-block w-100" alt="Paris">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Paris, France</h5>
+          <p>The City of Love and Lights awaits you.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/newyorkf.webp" class="d-block w-100" alt="New York">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>New York, USA</h5>
+          <p>Discover the vibrant life of the Big Apple.</p>
+        </div>
+      </div>
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+
+  <section class="welcome-section">
+    <div class="container">
+      <h2>Welcome to Tourer</h2>
+      <p class="lead">
+        Discover the world’s most beautiful destinations with us.
+        Choose from hand-picked packages and make unforgettable memories.
+      </p>
+      <a href="destinations.html" class="btn btn-light">Explore Destinations</a>
+    </div>
+  </section>
+
+
+  <section id="services" class="py-5" style="background-color:#f8f4f4;">
+    <div class="container">
+      <p class="text-center text-primary fw-bold">SERVICES</p>
+      <h2 class="text-center mb-5 fw-bold">Travel & Tour Services</h2>
+
+      <div class="row g-4">
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card shadow-sm border-0 text-center p-4 h-100">
+            <img src="https://cdn-icons-png.flaticon.com/512/3179/3179068.png" alt="Different Countries"
+              class="mx-auto mb-3" width="70">
+            <h5 class="fw-bold text-danger">Different Countries</h5>
+            <p class="text-muted">"Discover new places, cultures, and experiences with our unforgettable tour."</p>
+            <a href="different-countries.html" class="btn btn-secondary rounded-pill px-4 fw-bold">Read more</a>
+          </div>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card shadow-sm border-0 text-center p-4 h-100">
+            <img src="https://cdn-icons-png.flaticon.com/512/1532/1532688.png" alt="Mountain Tours" class="mx-auto mb-3"
+              width="70">
+            <h5 class="fw-bold text-danger">Mountain Tours</h5>
+            <p class="text-muted">"Experience breathtaking views and adventure with our unforgettable mountain tours."
+            </p>
+            <a href="mountain-tours.html" class="btn btn-secondary rounded-pill px-4 fw-bold">Read more</a>
+          </div>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card shadow-sm border-0 text-center p-4 h-100">
+            <img src="https://cdn-icons-png.flaticon.com/512/3448/3448609.png" alt="Travel Guide" class="mx-auto mb-3"
+              width="70">
+            <h5 class="fw-bold text-danger">Travel Guide</h5>
+            <p class="text-muted">"A travel guide to help you explore destinations with ease, insight, and unforgettable
+              experiences."</p>
+            <a href="travel-guide.html" class="btn btn-secondary rounded-pill px-4 fw-bold">Read more</a>
+          </div>
+        </div>
+
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card shadow-sm border-0 text-center p-4 h-100">
+            <img src="https://cdn-icons-png.flaticon.com/512/2331/2331937.png" alt="Hotel Booking" class="mx-auto mb-3"
+              width="70">
+            <h5 class="fw-bold text-danger">Hotel Booking</h5>
+            <p class="text-muted">"Book your perfect stay with ease, comfort, and the best deals on hotels."</p>
+            <a href="hotel-booking.html" class="btn btn-secondary rounded-pill px-4 fw-bold">Read more</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <section class="packages py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h6 class="text-uppercase text-primary fw-bold">Our Gallery</h6>
+        <h2 class="fw-bold">Travel & Tours Gallery</h2>
+      </div>
+ 
+      <div class="row g-4">
+
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/baligal.webp" class="card-img-top" alt="bali">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">Lets Discover The World Beautiful Places Together</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4.8 </span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/tokyo2.jpg" class="card-img-top" alt="tokyo">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">where every street tells a new story</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4.8 </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/newyprk2.jpg" class="card-img-top" alt="newyork">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">In New York, every street is an adventure, and every skyline view feels
+                like a dream unfolding.</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4</span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/australia2.jpg" class="card-img-top" alt="australia">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">Exploring Australia’s buildings is discov
+                ering stories etched in stone,
+                glass, and sky.</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4 </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/rome2.jpg" class="card-img-top" alt="rome">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">In Rome, every street whispers history, and every building tells a timeless
+                story.</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4 </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="card package-card h-100 shadow-sm border-0">
+            <img src="img/paris2.jpg" class="card-img-top" alt="Paris">
+            <div class="card-body">
+
+              <h5 class="card-title fw-bold">Lets Discover The World Beautiful Places Together</h5>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+              <span class="text-muted"><i class="fas fa-star text-danger"></i> 4.5 </span>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer bg-dark text-light pt-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-4 mb-4">
+          <h2 class="logo-text fw-bold">TOUR<span class="text-warning">ER.</span></h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Similique beatae, reprehenderit ipsum amet non maxime
+            eius nostrum quam ipsa dolor rem culpa illo veritatis
+            incidunt pariatur.
+          </p>
+          <h5 class="mt-4 fw-bold">FOLLOW US</h5>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">Pages Links</h5>
+          <ul class="list-unstyled mt-3">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Tours</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Packages</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">Contact Us</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i>123 Street, New York</p>
+          <p><i class="fas fa-envelope me-2"></i>Example@gmail.com</p>
+          <p><i class="fas fa-phone me-2"></i>+021-1234 5678</p>
+        </div>
+      </div>
+
+
+      <div class="footer-bottom text-center py-3 mt-3 border-top border-secondary">
+        <p class="mb-0">Copyright © Web Tutorials. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

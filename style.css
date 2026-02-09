@@ -1,0 +1,259 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  color: #f8f9fa !important;
+}
+
+
+.navbar-nav .nav-link {
+  font-size: 1rem;
+  margin-left: 15px;
+  transition: color 0.3s ease;
+}
+
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important; 
+}
+
+
+.navbar-nav .nav-link.active {
+  color: #0d6efd !important;
+  font-weight: bold;
+}
+ body {
+      background-color: #f8f9fa;
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .page-header {
+      margin-top: 100px;
+      text-align:center;
+      margin-bottom: 40px;
+    }
+    body {
+      background-color: #f8f9fa;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?paris,eiffel') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color:black;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .content {
+      margin-top: 40px;
+    }
+    .card-body {
+  display: flex;
+  flex-direction: column;
+}
+.card-body .btn {
+  margin-top: auto; /* Push button to bottom */
+}
+ .hero {
+      background: url('https://source.unsplash.com/1600x600/?bali,beach') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color:black;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .content {
+      margin-top: 40px;
+    }
+  body { background-color: #f8f9fa; }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?newyork,city') no-repeat center center/cover;
+      height: 60vh; display: flex; align-items: center; justify-content: center;
+      color: white; text-align: center;
+    }
+    .hero h1 { font-size: 3rem; font-weight: bold; text-shadow: 2px 2px 6px rgba(0,0,0,0.7); }
+    .content { margin-top: 40px; }
+     body { background-color: #f8f9fa; }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?sydney,opera') no-repeat center center/cover;
+      height: 60vh; display: flex; align-items: center; justify-content: center;
+      color: white; text-align: center;
+    }
+    .hero h1 { font-size: 3rem; font-weight: bold; text-shadow: 2px 2px 6px rgba(0,0,0,0.7); }
+    .content { margin-top: 40px; }
+    body { background-color: #f8f9fa; }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?rome,colosseum') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .content { margin-top: 40px; }
+    .package-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .price-tag {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #28a745;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?travel,adventure') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: black;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+    .about-section {
+      padding: 50px 0;
+    }
+    body {
+      padding-top: 70px; /* Prevent navbar overlap */
+    }
+    .footer{
+      text-align: center;
+    }
+    body {
+      background-color: #f8f9fa;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?travel,contact') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      margin-top: 56px; /* height of navbar */
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+     body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .welcome-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .welcome-section h2 {
+      font-weight: 600;
+    }
+    /* ✅ Make carousel images smaller */
+      .custom-carousel-img {
+    height: 350px !important;  /* force smaller height */
+    object-fit: cover;         /* crop nicely */
+  }
+
+   
+
+    /* ✅ Carousel smaller images */
+    .carousel-item img {
+      height: 400px;  
+      object-fit: cover;
+    }
+
+    /* ✅ Welcome section with gradient background */
+    .welcome-section {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff); /* 🔥 unique gradient */
+      border-radius: 12px;
+      margin: 40px auto;
+      max-width: 900px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      color: white;
+    }
+
+    .welcome-section h2 {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .welcome-section p {
+      font-size: 1.1rem;
+      margin: 15px 0;
+    }
+
+    .welcome-section .btn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-weight: 500;
+    }
+    .country-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.country-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* image zoom inside card */
+.country-card img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.country-card:hover img {
+  transform: scale(1.1);
+}
+.packages {
+  background-color: #f8f5f4;
+}
+
+.package-card img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px 6px 0 0;
+}
+
+.package-card h5 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.package-card .card-footer {
+  font-size: 0.9rem;
+}
+

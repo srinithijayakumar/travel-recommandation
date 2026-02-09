@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Tours</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"> <!-- your CSS file -->
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Tourer</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Mountain Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="different-countries.html">Countries</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <!-- Welcome Section -->
+  <section class="welcome-section">
+    <h2>Adventure Awaits!</h2>
+    <p>Join us on breathtaking mountain tours around the world. Hike, trek, and explore nature like never before.</p>
+    <a href="#tours" class="btn btn-light">Explore Tours</a>
+  </section>
+
+  <!-- Tours Section -->
+  <section class="content container my-5" id="tours">
+    <h2 class="text-center mb-4">Our Mountain Tours</h2>
+    <div class="row g-4">
+
+      <!-- Tour Card 1 -->
+      <div class="col-md-4">
+        <div class="card country-card">
+          <img src="img/everest.jpg" class="card-img-top" alt="Everest">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Mount Everest</h5>
+            <p class="card-text">Experience the thrill of the world's highest peak with guided treks and breathtaking views.</p>
+            <span class="price-tag">40,000</span>
+            <a href="booking.html?tour=Mount Everest&price=40000" class="btn btn-primary mt-3">Book Now</a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Tour Card 2 -->
+      <div class="col-md-4">
+        <div class="card country-card">
+          <img src="img/switzerland.jpg" class="card-img-top" alt="Alps">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Swiss Alps</h5>
+            <p class="card-text">Discover the picturesque Alps with guided hikes, skiing, and cozy mountain lodges.</p>
+            <span class="price-tag">70,000</span>
+<a href="booking.html?tour=Swiss Alps&price=70000" class="btn btn-primary mt-3">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tour Card 3 -->
+      <div class="col-md-4">
+        <div class="card country-card">
+          <img src="img/ROCKY-MOUNTAINS.webp" class="card-img-top" alt="Rockies">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Rocky Mountains</h5>
+            <p class="card-text">Adventure through North America's Rockies with hiking trails, wildlife, and stunning views.</p>
+            <span class="price-tag">50,000</span>
+<a href="booking.html?tour=Rocky Mountains&price=50000" class="btn btn-primary mt-3">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-dark text-white py-4">
+    <p>&copy; 2025 Tourer. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
